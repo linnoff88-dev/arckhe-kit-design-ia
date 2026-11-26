@@ -6,7 +6,7 @@
 </div>
 
 
-[![Kit Design com IA](guia/assets/banner.jpg)](https://inematds.github.io/kit-design-ia/guia/)
+[![Kit Design com IA](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **[PortuguêÂªs](README.md) êÂ· [English](README.en.md) êÂ· [EspaêÂ±ol](README.es.md)**
 
@@ -16,11 +16,11 @@ O Kit Design com IA êÂ© uma seleêÂ§êÂ£o comentada de trêÂªs 
 
 ## Guia de uso
 
-https://inematds.github.io/kit-design-ia/guia/
+https://linnoff88-dev.github.io/arckhe-/guia/
 
 ## VêÂ­deo de apresentaêÂ§êÂ£o
 
-[Assista ao RTEX no canal INEMA FTD](https://youtube.com/shorts/DLPw-sI_TJI) ê¢â¬â em portuguêÂªs.
+[Assista ao RTEX no canal ARCKHÉ FTD](https://youtube.com/shorts/DLPw-sI_TJI) ê¢â¬â em portuguêÂªs.
 
 ## As trêÂªs referêÂªncias
 
@@ -43,11 +43,11 @@ Crie uma pêÂ¡gina para uma oficina gratuita, com data real, pêÂºblico,
 
 ## AtualizaêÂ§êÂ£o e atribuiêÂ§êÂ£o
 
-Consulta documental em 08/11/2026. Datas e licenêÂ§as estêÂ£o em [fontes.json](referencias/fontes.json). NêÂ£o fizemos teste comparativo gerando o mesmo site. Este kit êÂ© uma curadoria independente do INEMA, sem vêÂ­nculo com os autores. NêÂ£o redistribui o cêÂ³digo das bibliotecas; cada referêÂªncia mantêÂ©m sua licenêÂ§a. Consulte o histêÂ³rico upstream antes de instalar.
+Consulta documental em 08/11/2026. Datas e licenêÂ§as estêÂ£o em [fontes.json](referencias/fontes.json). NêÂ£o fizemos teste comparativo gerando o mesmo site. Este kit êÂ© uma curadoria independente do ARCKHÉ, sem vêÂ­nculo com os autores. NêÂ£o redistribui o cêÂ³digo das bibliotecas; cada referêÂªncia mantêÂ©m sua licenêÂ§a. Consulte o histêÂ³rico upstream antes de instalar.
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHÉ AI
 
-Kit aberto e gratuito: https://inema.club
+Kit aberto e gratuito: https://ARCKHÉ AI
 
 ## LicenêÂ§a
 

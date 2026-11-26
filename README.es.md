@@ -8,7 +8,7 @@ Kit de diseño con IA es una selección comentada de tres bibliotecas de instruc
 
 ## Guía de uso
 
-https://inematds.github.io/kit-design-ia/guia/es/
+https://linnoff88-dev.github.io/arckhe-/guia/es/
 
 🎬 Video: https://www.youtube.com/shorts/DLPw-sI_TJI
 
@@ -33,11 +33,11 @@ Crea una página para un taller gratuito, con fecha real, público, duración e 
 
 ## Actualización y atribución
 
-Consulta documental del 08/11/2026. Las fechas y licencias están en [fontes.json](referencias/fontes.json). No hicimos una prueba comparativa generando el mismo sitio. Este kit es una selección independiente del INEMA, sin vínculo con los autores. No redistribuye el código de las bibliotecas; cada referencia mantiene su licencia. Consulta el historial upstream antes de instalar.
+Consulta documental del 08/11/2026. Las fechas y licencias están en [fontes.json](referencias/fontes.json). No hicimos una prueba comparativa generando el mismo sitio. Este kit es una selección independiente del ARCKHÉ, sin vínculo con los autores. No redistribuye el código de las bibliotecas; cada referencia mantiene su licencia. Consulta el historial upstream antes de instalar.
 
-## Más en INEMA.CLUB
+## Más en ARCKHÉ AI
 
-Kit abierto y gratuito: https://inema.club
+Kit abierto y gratuito: https://ARCKHÉ AI
 
 ## Licencia
 

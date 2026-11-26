@@ -1,7 +1,7 @@
 {
   "data": "2026-11-08",
-  "repositorio": "https://github.com/inematds/kit-design-ia",
-  "guia": "https://inematds.github.io/kit-design-ia/guia/",
+  "repositorio": "https://github.com/linnoff88-dev/kit-design-ia",
+  "guia": "https://linnoff88-dev.github.io/arckhe-/guia/",
   "telegram": "https://t.me/c/3650752323/3862",
   "telegram_menu_mensagem": 3874,
   "portal_commits": [
@@ -21,7 +21,7 @@
   "arte": "Banners PT e capa gerados pela assinatura; EN/ES usam hero sem texto (fallback do gerador).",
   "video": {
     "url": "https://youtube.com/shorts/DLPw-sI_TJI",
-    "canal": "lives3 / INEMA FTD",
+    "canal": "lives3 / ARCKHÉ FTD",
     "publicado_em": "2026-11-09",
     "qa": "aprovado",
     "revisor_independente": "aprovado, impacto 8"

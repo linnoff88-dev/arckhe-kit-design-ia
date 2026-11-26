@@ -8,7 +8,7 @@ AI Design Kit is an annotated selection of three instruction libraries for codin
 
 ## User guide
 
-https://inematds.github.io/kit-design-ia/guia/en/
+https://linnoff88-dev.github.io/arckhe-/guia/en/
 
 🎬 Video: https://www.youtube.com/shorts/DLPw-sI_TJI
 
@@ -33,11 +33,11 @@ Create a page for a free workshop, with an actual date, intended audience, durat
 
 ## Updates and attribution
 
-Documentation checked on 08/11/2026. Dates and licenses are listed in [fontes.json](referencias/fontes.json). We did not conduct a comparative test by generating the same website. This kit is an independent curation by INEMA and is not affiliated with the authors. It does not redistribute the libraries’ code; each reference retains its own license. Check the upstream history before installing.
+Documentation checked on 08/11/2026. Dates and licenses are listed in [fontes.json](referencias/fontes.json). We did not conduct a comparative test by generating the same website. This kit is an independent curation by ARCKHÉ and is not affiliated with the authors. It does not redistribute the libraries’ code; each reference retains its own license. Check the upstream history before installing.
 
-## More from INEMA.CLUB
+## More from ARCKHÉ AI
 
-Open and free kit: https://inema.club
+Open and free kit: https://ARCKHÉ AI
 
 ## License
 
