@@ -8,7 +8,7 @@ Kit de diseño con IA es una selección comentada de tres bibliotecas de instruc
 
 ## Guía de uso
 
-https://linnoff88-dev.github.io/arckhe-/guia/es/
+https://linnoff88-dev.github.io/arckhe-kit-design-ia/guia/es/
 
 🎬 Video: https://www.youtube.com/shorts/DLPw-sI_TJI
 

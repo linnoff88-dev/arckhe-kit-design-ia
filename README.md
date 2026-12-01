@@ -1,61 +1,48 @@
-ï»¿# Kit Design com IA
+# Kit Design com IA
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+[![Kit Design com IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-design-ia/guia/)
 
+**[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![Kit Design com IA](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+## O que é
 
-**[PortuguêÂªs](README.md) êÂ· [English](README.en.md) êÂ· [EspaêÂ±ol](README.es.md)**
-
-## O que êÂ©
-
-O Kit Design com IA êÂ© uma seleêÂ§êÂ£o comentada de trêÂªs bibliotecas de instruêÂ§êÂµes para assistentes de programaêÂ§êÂ£o. Serve para quem cria sites e quer orientar melhor o visual, os efeitos e a revisêÂ£o de qualidade. O kit reêÂºne critêÂ©rios de escolha, prompts e um exercêÂ­cio para usar Impeccable, MengTo Skills e UI UX Pro Max. Para comeêÂ§ar, basta ler o guia; para aplicar, use seu assistente de programaêÂ§êÂ£o e um projeto local.
+O Kit Design com IA é uma seleção comentada de três bibliotecas de instruções para assistentes de programação. Serve para quem cria sites e quer orientar melhor o visual, os efeitos e a revisão de qualidade. O kit reúne critérios de escolha, prompts e um exercício para usar Impeccable, MengTo Skills e UI UX Pro Max. Para começar, basta ler o guia; para aplicar, use seu assistente de programação e um projeto local.
 
 ## Guia de uso
 
-https://linnoff88-dev.github.io/arckhe-/guia/
+https://linnoff88-dev.github.io/arckhe-kit-design-ia/guia/
 
-## VêÂ­deo de apresentaêÂ§êÂ£o
+## Vídeo de apresentação
 
-[Assista ao RTEX no canal ARCKHÉ FTD](https://youtube.com/shorts/DLPw-sI_TJI) ê¢â¬â em portuguêÂªs.
+[Assista ao RTEX no canal ARCKHÉ AI FTD](https://youtube.com/shorts/DLPw-sI_TJI) — em português.
 
-## As trêÂªs referêÂªncias
+## As três referências
 
-- [Impeccable](https://github.com/pbakaus/impeccable): Revisar e aperfeiêÂ§oar uma interface existente. LicenêÂ§a upstream: Apache-2.0.
-- [MengTo Skills](https://github.com/MengTo/Skills): Escolher uma têÂ©cnica, uma referêÂªncia visual ou um fluxo especêÂ­fico. LicenêÂ§a upstream: MIT.
-- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): Pesquisar estilos, paletas e diretrizes para um sistema visual. LicenêÂ§a upstream: MIT.
+- [Impeccable](https://github.com/pbakaus/impeccable): Revisar e aperfeiçoar uma interface existente. Licença upstream: Apache-2.0.
+- [MengTo Skills](https://github.com/MengTo/Skills): Escolher uma técnica, uma referência visual ou um fluxo específico. Licença upstream: MIT.
+- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): Pesquisar estilos, paletas e diretrizes para um sistema visual. Licença upstream: MIT.
 
 ## Comece aqui
 
-1. Abra seu projeto no assistente que jêÂ¡ utiliza.
-2. Cole o texto de [direêÂ§êÂ£o](prompts/01-direcao.md) e revise a proposta.
-3. Aplique [implementaêÂ§êÂ£o](prompts/02-implementacao.md) em uma seêÂ§êÂ£o.
-4. FaêÂ§a a [revisêÂ£o](prompts/03-revisao.md) e teste os controles no celular e teclado.
+1. Abra seu projeto no assistente que já utiliza.
+2. Cole o texto de [direção](prompts/01-direcao.md) e revise a proposta.
+3. Aplique [implementação](prompts/02-implementacao.md) em uma seção.
+4. Faça a [revisão](prompts/03-revisao.md) e teste os controles no celular e teclado.
 
-NêÂ£o êÂ© necessêÂ¡rio instalar as trêÂªs bibliotecas para ler ou usar os prompts. Para carregar uma skill original, siga a documentaêÂ§êÂ£o do respectivo repositêÂ³rio e revise o arquivo antes de executêÂ¡-lo. Os prompts nêÂ£o instalam dependêÂªncias.
+Não é necessário instalar as três bibliotecas para ler ou usar os prompts. Para carregar uma skill original, siga a documentação do respectivo repositório e revise o arquivo antes de executá-lo. Os prompts não instalam dependências.
 
-## ExercêÂ­cio
+## Exercício
 
-Crie uma pêÂ¡gina para uma oficina gratuita, com data real, pêÂºblico, duraêÂ§êÂ£o e inscriêÂ§êÂ£o. Defina o sistema visual, implemente o formulêÂ¡rio e revise em 390 e 1280 pixels. Pronto quando a inscriêÂ§êÂ£o tiver rêÂ³tulos, mensagens de erro e confirmaêÂ§êÂ£o, todos os controles funcionarem por teclado e nêÂ£o houver conteêÂºdo cortado.
+Crie uma página para uma oficina gratuita, com data real, público, duração e inscrição. Defina o sistema visual, implemente o formulário e revise em 390 e 1280 pixels. Pronto quando a inscrição tiver rótulos, mensagens de erro e confirmação, todos os controles funcionarem por teclado e não houver conteúdo cortado.
 
-## AtualizaêÂ§êÂ£o e atribuiêÂ§êÂ£o
+## Atualização e atribuição
 
-Consulta documental em 08/11/2026. Datas e licenêÂ§as estêÂ£o em [fontes.json](referencias/fontes.json). NêÂ£o fizemos teste comparativo gerando o mesmo site. Este kit êÂ© uma curadoria independente do ARCKHÉ, sem vêÂ­nculo com os autores. NêÂ£o redistribui o cêÂ³digo das bibliotecas; cada referêÂªncia mantêÂ©m sua licenêÂ§a. Consulte o histêÂ³rico upstream antes de instalar.
+Consulta documental em 08/11/2026. Datas e licenças estão em [fontes.json](referencias/fontes.json). Não fizemos teste comparativo gerando o mesmo site. Este kit é uma curadoria independente do ARCKHÉ AI, sem vínculo com os autores. Não redistribui o código das bibliotecas; cada referência mantém sua licença. Consulte o histórico upstream antes de instalar.
 
 ## Mais no ARCKHÉ AI
 
-Kit aberto e gratuito: https://ARCKHÉ AI
+Kit aberto e gratuito: https://linnoff88-dev.github.io/arckhe-kit-design-ia
 
-## LicenêÂ§a
+## Licença
 
 MIT para os textos e prompts autorais deste kit.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>

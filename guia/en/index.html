@@ -2,25 +2,26 @@
 
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Design Kit — Three references for creating and reviewing interfaces</title>
 <meta name="description" content="A practical guide to Impeccable, MengTo Skills, and UI UX Pro Max.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-kit-design-ia/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-kit-design-ia/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-kit-design-ia/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -51,7 +52,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -85,7 +86,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -120,7 +121,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span> 
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/kit-design-ia" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-kit-design-ia" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -131,7 +132,7 @@
   <span class="chip">Video</span>
   <h2>Watch the explainer</h2>
   <p class="sub">The project explained in a few minutes.</p>
-  <div style="position:relative;width:min(360px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube.com/embed/DLPw-sI_TJI" title="Watch the explainer" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
+  <div style="position:relative;width:min(360px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube.com/embed/DLPw-sI_TJI" title="Watch the explainer" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
 </div></section>
 
 <section id="oque"><div class="wrap"><h2>Choose by task</h2><div class="grid g3"><div class="card"><h3><a href="https://github.com/pbakaus/impeccable">Impeccable</a></h3><p>Review and improve an existing interface.</p><small>Apache-2.0 · <a href="https://github.com/pbakaus/impeccable/commits">History</a></small></div><div class="card"><h3><a href="https://github.com/MengTo/Skills">MengTo Skills</a></h3><p>Choose a technique, visual reference, or specific workflow.</p><small>MIT · <a href="https://github.com/MengTo/Skills/commits">History</a></small></div><div class="card"><h3><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">UI UX Pro Max</a></h3><p>Research styles, palettes, and guidelines for a visual system.</p><small>MIT · <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits">History</a></small></div></div><p>These are complementary references. This comparison is based on documentation and does not promise better results for every project.</p></div></section>
@@ -139,5 +140,5 @@
 <section id="guia"><div class="wrap"><h2>Use it in your project today</h2><p>Open a project in the coding assistant you already use. Download the kit from GitHub or open the files below. The prompts do not install tools or require an API. To use a reference without installing it, open the official link, choose the skill folder, and provide its SKILL.md to the assistant as context. If it is unavailable, apply the exercise checklist and mark the review as manual.</p><div class="step"><div class="b">1</div><div><h3>Direction</h3><p>Read the context of my project. Define the audience, primary action, tone, constraints, hierarchy, typography, and colors by function. Use UI UX Pro Max as a reference when available. Explain each decision and preserve the existing identity. Do not invent clients, metrics, or testimonials. Deliver a proposal before implementation.</p><a href="https://github.com/linnoff88-dev/arckhe-kit-design-ia/blob/main/prompts/01-direcao.md">Open prompt</a></div></div><div class="step"><div class="b">2</div><div><h3>Implementation</h3><p>Read the approved direction. Choose only the technique needed for this task from MengTo Skills, and read its SKILL.md. Implement a section with real content. Consider mobile devices, keyboard access, and reduced-motion preferences. List dependencies. External services require authorization; do not activate them automatically.</p><a href="https://github.com/linnoff88-dev/arckhe-kit-design-ia/blob/main/prompts/02-implementacao.md">Open prompt</a></div></div><div class="step"><div class="b">3</div><div><h3>Review</h3><p>Use Impeccable to review this interface. Inspect the rendered page on mobile and desktop. Report specific issues with readability, contrast, navigation, states, and performance, including their locations and the smallest possible fix. Correct authorized defects, check again, and distinguish observed evidence from aesthetic suggestions.</p><a href="https://github.com/linnoff88-dev/arckhe-kit-design-ia/blob/main/prompts/03-revisao.md">Open prompt</a></div></div><p>To install an original library, follow its official README. Choose the smallest skill you need and review dependencies and services before running it.</p></div></section>
 <section id="exemplos"><div class="wrap"><h2>Practice: a free workshop</h2><p>Create a page with real audience, date, duration, and registration form details. Define the direction, implement a section, and review it at 390 and 1280 pixels.</p><div class="card"><h3>Done when</h3><p>The form has labels, an error message, and confirmation; all controls work with a keyboard; the text is readable and no content is cut off on mobile. Confirm what was actually tested.</p></div></div></section>
 <section id="roadmap"><div class="wrap"><h2>Sources and maintenance</h2><p>Checked on 11/08/2026. Impeccable and MengTo: last commit checked on 11/08. UI UX Pro Max: 11/07. Dates are not a guarantee of quality. Check the official histories before updating.</p><p>Independent curation. The original projects retain their authorship and licenses; this kit brings together links and original prompts. <a href="https://github.com/linnoff88-dev/arckhe-kit-design-ia/blob/main/referencias/fontes.json">Source record</a>.</p></div></section>
-<footer><div class="wrap"><p>AI Design Kit · <a href="https://github.com/linnoff88-dev/kit-design-ia">GitHub</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI — open projects and courses</a></p></div></footer>
+<footer><div class="wrap"><p>AI Design Kit · <a href="https://github.com/linnoff88-dev/arckhe-kit-design-ia">GitHub</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI — open projects and courses</a></p></div></footer>
 <script>const b=document.body,t=document.getElementById('themeToggle');if(localStorage.getItem('kit-design-ia-theme')==='light')b.classList.add('light');t.onclick=()=>{b.classList.toggle('light');localStorage.setItem('kit-design-ia-theme',b.classList.contains('light')?'light':'dark')};</script></body></html>

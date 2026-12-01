@@ -8,7 +8,7 @@ AI Design Kit is an annotated selection of three instruction libraries for codin
 
 ## User guide
 
-https://linnoff88-dev.github.io/arckhe-/guia/en/
+https://linnoff88-dev.github.io/arckhe-kit-design-ia/guia/en/
 
 🎬 Video: https://www.youtube.com/shorts/DLPw-sI_TJI
 
