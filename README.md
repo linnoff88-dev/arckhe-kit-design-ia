@@ -1,6 +1,6 @@
 # Kit Design com IA
 
-[![Kit Design com IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-design-ia/guia/)
+[![Kit Design com IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-design-ia/guia/index.html)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
