@@ -41,7 +41,7 @@ Consulta documental em 08/11/2026. Datas e licenças estão em [fontes.json](ref
 
 ## Mais no ARCKHÉ AI
 
-Kit aberto e gratuito: https://linnoff88-dev.github.io/arckhe-kit-design-ia
+Kit aberto e gratuito: https://linnoff88-dev.github.io/arckhe-kit-design-ia/
 
 ## Licença
 
